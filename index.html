@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laundry Services App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Laundry Service</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        <div class="user">Shraddha</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-left">
+            <h1>Revitalize Your Clothes With Expert Laundry Services!</h1>
+
+            <button>Book a Service Today</button>
+        </div>
+
+        <div class="hero-right">
+            <img src="laundry.jpg"
+                 alt="Laundry Image">
+        </div>
+
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievement">
+
+        <div>
+            <h2>15+</h2>
+            <p>Services</p>
+        </div>
+
+        <div>
+            <h2>240+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div>
+            <h2>2+</h2>
+            <p>Years Experience</p>
+        </div>
+
+    </section>
+
+    <!-- Main Section -->
+    <section class="main">
+
+        <!-- Left Div -->
+        <div class="left">
+
+            <h2>Our Laundry Services</h2>
+
+            <div class="service-card">
+                <h3>Wash & Fold</h3>
+                <p>₹200</p>
+
+                <button onclick="addService('Wash & Fold',200)">
+                    Add Item
+                </button>
+
+                <button onclick="removeService(200)">
+                    Remove Item
+                </button>
+            </div>
+
+            <div class="service-card">
+                <h3>Dry Cleaning</h3>
+                <p>₹350</p>
+
+                <button onclick="addService('Dry Cleaning',350)">
+                    Add Item
+                </button>
+
+                <button onclick="removeService(350)">
+                    Remove Item
+                </button>
+            </div>
+
+            <div class="service-card">
+                <h3>Ironing</h3>
+                <p>₹150</p>
+
+                <button onclick="addService('Ironing',150)">
+                    Add Item
+                </button>
+
+                <button onclick="removeService(150)">
+                    Remove Item
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Right Div -->
+        <div class="right">
+
+            <h2>Book Now</h2>
+
+            <h3>Selected Services</h3>
+
+            <ul id="serviceList"></ul>
+
+            <h3>Total Amount : ₹<span id="total">0</span></h3>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email">
+
+            <button onclick="bookNow()">
+                Book Now
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </section>
+
+    <!-- Quality Description -->
+    <section class="quality">
+
+        <h2>Why Choose Us?</h2>
+
+        <p>Premium laundry services with professional care.</p>
+
+        <ul>
+            <li>High Quality Cleaning</li>
+            <li>Affordable Pricing</li>
+            <li>Fast Delivery</li>
+            <li>Customer Satisfaction</li>
+        </ul>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <h2>Subscribe to Our Newsletter</h2>
+
+        <input type="text"
+               placeholder="Full Name">
+
+        <input type="email"
+               placeholder="Email">
+
+        <button>Subscribe</button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div>
+            <h3>Laundry Service</h3>
+            <p>Professional Laundry Solutions</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <p>Home</p>
+            <p>Services</p>
+            <p>About Us</p>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>support@laundry.com</p>
+            <p>+91 9876543210</p>
+        </div>
+
+    </footer>
+
+<script src="script1.js"></script>
+
+</body>
+</html>
+</html>
